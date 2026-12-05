@@ -1,0 +1,31 @@
+{
+  "dataset_type": "synthetic mechanistic equilibrium-dispersive chromatography",
+  "seed": 20261202,
+  "runs": 32,
+  "cells": 80,
+  "time_points_per_run": 401,
+  "field_axial_samples_per_time": 21,
+  "column_length_cm": 25.0,
+  "interstitial_velocity_cm_s": 0.2507,
+  "total_porosity": 0.4,
+  "phase_ratio_F": 1.4999999999999998,
+  "axial_dispersion_mm2_s": 0.087,
+  "axial_dispersion_cm2_s": 0.0008699999999999999,
+  "isotherm": "competitive binary Langmuir",
+  "H": [
+    1.0,
+    2.0
+  ],
+  "b": [
+    0.1,
+    0.1
+  ],
+  "boundary_conditions": {
+    "inlet": "Danckwerts flux J(0,t)=u*c_feed(t)",
+    "outlet": "zero concentration gradient; J(L,t)=u*c(L,t)",
+    "initial": "initially unloaded column"
+  },
+  "solver": "SciPy solve_ivp BDF, conservative finite-volume fluxes",
+  "noise": "1% heteroscedastic Gaussian perturbation on outlet curves; clean values retained",
+  "important_limitation": "Synthetic data are a controlled benchmark, not measured PANACHE experimental data."
+}
